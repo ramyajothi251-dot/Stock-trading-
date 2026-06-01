@@ -1,0 +1,56 @@
+{
+  "name": "SWINGR Trading - Stock Market Platform",
+  "short_name": "SWINGR",
+  "description": "Advanced stock trading and portfolio management platform",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0e1a",
+  "theme_color": "#00d4ff",
+  "categories": ["finance"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230a0e1a' width='540' height='720'/><text x='50%' y='100' font-size='60' fill='%2300d4ff' text-anchor='middle' font-weight='bold'>SWINGR</text><text x='50%' y='200' font-size='20' fill='%23e0e0e0' text-anchor='middle'>Trading Platform</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230a0e1a' width='192' height='192' rx='45'/><text x='50%' y='50%' font-size='100' fill='%2300d4ff' text-anchor='middle' dy='.3em' font-weight='bold'>$</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%230a0e1a' width='512' height='512' rx='110'/><text x='50%' y='50%' font-size='280' fill='%2300d4ff' text-anchor='middle' dy='.3em' font-weight='bold'>$</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230a0e1a' width='192' height='192' rx='0'/><text x='50%' y='50%' font-size='100' fill='%2300d4ff' text-anchor='middle' dy='.3em' font-weight='bold'>$</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "View Market",
+      "short_name": "Market",
+      "description": "Check latest stock prices",
+      "url": "?tab=market",
+      "icons": [{"src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230a0e1a' width='192' height='192' rx='45'/><text x='50%' y='50%' font-size='100' fill='%2300d4ff' text-anchor='middle' dy='.3em'>📊</text></svg>", "sizes": "192x192"}]
+    },
+    {
+      "name": "My Portfolio",
+      "short_name": "Portfolio",
+      "description": "View your holdings",
+      "url": "?tab=portfolio",
+      "icons": [{"src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230a0e1a' width='192' height='192' rx='45'/><text x='50%' y='50%' font-size='100' fill='%2300d4ff' text-anchor='middle' dy='.3em'>🏆</text></svg>", "sizes": "192x192"}]
+    }
+  ]
+}
